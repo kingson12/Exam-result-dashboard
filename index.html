@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Results Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <nav class="top-navbar">
+        <div class="logo">EduTrack</div>
+        <div class="user-info">
+            <span>John Doe</span>
+            <i class="fas fa-user-circle"></i>
+            <i class="fas fa-bell"></i>
+            <button class="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        <aside class="sidebar">
+            <ul class="nav-links">
+                <li class="active"><a href="#"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                <li><a href="#"><i class="fas fa-book"></i> Subjects</a></li>
+                <li><a href="#"><i class="fas fa-poll"></i> Results</a></li>
+                <li><a href="#"><i class="fas fa-calendar-check"></i> Attendance</a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <header class="page-header">
+                <h1>Exam Results Overview</h1>
+                <p>Your recent academic performance and subject breakdown</p>
+            </header>
+
+            <section class="summary-cards">
+                <div class="card">
+                    <div class="card-icon blue"><i class="fas fa-book-open"></i></div>
+                    <div class="card-info">
+                        <h2>8</h2>
+                        <p>Total Subjects</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon green"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="card-info">
+                        <h2>82%</h2>
+                        <p>Overall Average</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon green"><i class="fas fa-check-circle"></i></div>
+                    <div class="card-info">
+                        <h2>7</h2>
+                        <p>Passed</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon red"><i class="fas fa-times-circle"></i></div>
+                    <div class="card-info">
+                        <h2>1</h2>
+                        <p>Failed</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="subject-results">
+                <div class="results-header">
+                    <h3>Subject Results</h3>
+                    <button class="download-btn"><i class="fas fa-download"></i> Download Results (PDF)</button>
+                </div>
+                <div class="results-list">
+                    <div class="result-card">
+                        <div class="subject">Mathematics</div>
+                        <div class="grade">A</div>
+                        <div class="score">89 / 100</div>
+                        <div class="status passed"><span></span> Passed</div>
+                        <div class="date">2025-10-10</div>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                    <div class="result-card">
+                        <div class="subject">English Literature</div>
+                        <div class="grade">C</div>
+                        <div class="score">65 / 100</div>
+                        <div class="status passed"><span></span> Passed</div>
+                        <div class="date">2025-10-11</div>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                    <div class="result-card">
+                        <div class="subject">Physics</div>
+                        <div class="grade">B</div>
+                        <div class="score">78 / 100</div>
+                        <div class="status passed"><span></span> Passed</div>
+                        <div class="date">2025-10-12</div>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                    <div class="result-card">
+                        <div class="subject">Chemistry</div>
+                        <div class="grade">A</div>
+                        <div class="score">92 / 100</div>
+                        <div class="status passed"><span></span> Passed</div>
+                        <div class="date">2025-10-13</div>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                    <div class="result-card">
+                        <div class="subject">Biology</div>
+                        <div class="grade">B</div>
+                        <div class="score">75 / 100</div>
+                        <div class="status passed"><span></span> Passed</div>
+                        <div class="date">2025-10-14</div>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                    <div class="result-card">
+                        <div class="subject">History</div>
+                        <div class="grade">A</div>
+                        <div class="score">88 / 100</div>
+                        <div class="status passed"><span></span> Passed</div>
+                        <div class="date">2025-10-15</div>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                    <div class="result-card">
+                        <div class="subject">Geography</div>
+                        <div class="grade">B</div>
+                        <div class="score">80 / 100</div>
+                        <div class="status passed"><span></span> Passed</div>
+                        <div class="date">2025-10-16</div>
+                        <button classs="details-btn">View Details</button>
+                    </div>
+                    <div class="result-card">
+                        <div class="subject">Civic Education</div>
+                        <div class="grade">F</div>
+                        <div class="score">45 / 100</div>
+                        <div class="status failed"><span></span> Failed</div>
+                        <div class="date">2025-10-17</div>
+                        <button class="details-btn">View Details</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="performance-summary">
+                <h4>Performance Summary</h4>
+                <p>You performed excellently in core science subjects. Focus more on English Literature and Civic Education to improve overall average.</p>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
